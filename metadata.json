@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Gestion de Aduana v2",
+  "description": "Una aplicacion impulsada por IA para cargar, analizar y extraer datos estructurados de facturas en PDF para sistemas aduaneros. Los usuarios pueden revisar, editar y exportar la informacion extraida.",
+  "requestFramePermissions": []
+}
